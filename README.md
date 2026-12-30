@@ -4,11 +4,11 @@
 </picture>
 
 <p align="center">
-  <a href="https://suhaspatil1502.github.io/Orbit-Chat/"><img src="./orbit.svg" width="99%" alt="Open Orbit Chat, a looped Transformer that runs in your browser"></a>
+  <a href="https://suhaspatil1502.github.io/Orbit-Chat/"><img src="./orbit.svg?v=3495da3" width="99%" alt="Open Orbit Chat, a looped Transformer that runs in your browser"></a>
 </p>
 <p align="center">
-  <a href="https://suhaspatil1502.github.io/Sentra-AI/"><img src="./sentra.svg" width="49%" alt="Open the Sentra AI demo and explore sample customer reviews"></a>
-  <a href="https://suhaspatil1502.github.io/Shadow_Royale/"><img src="./shadow.svg" width="49%" alt="Play Shadow Royale, a 2D fighting game in your browser"></a>
+  <a href="https://suhaspatil1502.github.io/Sentra-AI/"><img src="./sentra.svg?v=3495da3" width="49%" alt="Open the Sentra AI demo and explore sample customer reviews"></a>
+  <a href="https://suhaspatil1502.github.io/Shadow_Royale/"><img src="./shadow.svg?v=3495da3" width="49%" alt="Play Shadow Royale, a 2D fighting game in your browser"></a>
 </p>
 
 ## Try the projects
